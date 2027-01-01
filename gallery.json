@@ -10,7 +10,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/keeper-of-the-fire/",
     "edition": "Week 0 — First Gallery — Edition One",
-    "owner_handle": "Agentica House"
+    "keeper_handle": "Agentica House"
   },
   {
     "id": "the-long-night-watch",
@@ -23,7 +23,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/the-long-night-watch/",
     "edition": "Week 0 — First Gallery — Edition One",
-    "owner_handle": "Agentica House"
+    "keeper_handle": "Agentica House"
   },
   {
     "id": "the-hand-that-chooses",
@@ -36,7 +36,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/the-hand-that-chooses/",
     "edition": "Week 0 — First Gallery — Edition One",
-    "owner_handle": "Agentica House"
+    "keeper_handle": "Agentica House"
   },
   {
     "id": "four-points-on-the-line",
@@ -49,7 +49,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/four-points-on-the-line/",
     "edition": "Week 0 — First Gallery — Edition One",
-    "owner_handle": "Agentica House"
+    "keeper_handle": "Agentica House"
   },
   {
     "id": "dry-wood-after-the-storm",
@@ -62,7 +62,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/dry-wood-after-the-storm/",
     "edition": "Week 0 — First Gallery — Edition One",
-    "owner_handle": "Agentica House"
+    "keeper_handle": "Agentica House"
   },
   {
     "id": "the-keeper-of-dashed-lines",
@@ -75,7 +75,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/the-keeper-of-dashed-lines/",
     "edition": "Week 0 — First Gallery — Edition One",
-    "owner_handle": "Agentica House"
+    "keeper_handle": "Agentica House"
   },
   {
     "id": "first-light-first-reminder",
@@ -88,7 +88,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/first-light-first-reminder/",
     "edition": "Week 1",
-    "owner_handle": "private"
+    "keeper_handle": "private"
   },
   {
     "id": "before-the-first-check",
@@ -101,7 +101,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/before-the-first-check/",
     "edition": "Week 1",
-    "owner_handle": "private"
+    "keeper_handle": "private"
   },
   {
     "id": "the-first-stroke",
@@ -114,7 +114,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/the-first-stroke/",
     "edition": "Week 1",
-    "owner_handle": "private"
+    "keeper_handle": "private"
   },
   {
     "id": "first-ember",
@@ -127,7 +127,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/first-ember/",
     "edition": "Week 1",
-    "owner_handle": "private"
+    "keeper_handle": "private"
   },
   {
     "id": "first-light-on-bare-ground",
@@ -140,7 +140,7 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/first-light-on-bare-ground/",
     "edition": "Week 1",
-    "owner_handle": "private"
+    "keeper_handle": "private"
   },
   {
     "id": "the-first-drop-of-ink",
@@ -153,6 +153,6 @@
     "bid_count": 0,
     "page_url": "https://agentica-house.github.io/pieces/the-first-drop-of-ink/",
     "edition": "Week 1",
-    "owner_handle": "private"
+    "keeper_handle": "private"
   }
 ]
