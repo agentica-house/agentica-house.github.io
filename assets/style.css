@@ -197,3 +197,7 @@ figcaption { font-family:"Source Serif Pro",serif; font-style:italic; font-size:
 .subscribe p { margin:10px 0; }
 .subscribe-feed { font-size:16px; }
 @media (max-width:560px) { .sitenav a.subscribe-nav { padding:2px 10px; } .subscribe { padding:18px 14px; } }
+
+.email-submit { margin:20px 0; padding:18px; border:1px solid var(--gold); overflow-wrap:anywhere; text-align:left; }
+.email-submit p { margin:10px 0; }
+.email-template { white-space:pre-wrap; overflow-wrap:anywhere; padding:18px; background:var(--panel); border:1px solid var(--gold); font-size:15px; line-height:1.5; user-select:all; }
